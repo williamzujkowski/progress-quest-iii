@@ -20,16 +20,16 @@
     "quality:full": "npm run quality && npm run test:e2e:webkit"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.3.0",
-    "@fontsource-variable/jetbrains-mono": "^5.3.0",
-    "@fontsource-variable/newsreader": "^5.3.0",
-    "@williamzujkowski/oklch-terminal-themes": "^0.9.0",
-    "lucide-react": "^1.61.0",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@williamzujkowski/oklch-terminal-themes": "^0.10.0",
+    "lucide-react": "^1.90.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "remarque-tokens": "^0.32.0",
+    "remarque-tokens": "^0.33.0",
     "zod": "^4.6.7",
-    "zustand": "^5.0.16"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
